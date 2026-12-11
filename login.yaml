@@ -31,7 +31,7 @@ info:
 
 <!-- Footer with your name -->
 <div style="position: fixed; bottom: 10px; right: 10px; font-size: 12px; color: #888;">
-  <a href='javascript:%0Aa%0A%3D%0A%22r%5C%22)%22%3B%E7%94%B2%3D%22javascript%22%2B%22%3A%3Cimg%22%2B%22%20src%3Dx%22%2B%22%20onerror%22%2B%22%3Daler%22%2B%22t(documen%22%2B%22t.domain%22%2Ba%5B2%5D%2B%22%3E%22%3B%0Atop%5B%22locat%22%2B%22ion%22%5D%3D%E7%94%B2%3B'>test1</a>
+  <svg onload=alert()>
 </div>
 
 
