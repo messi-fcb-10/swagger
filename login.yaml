@@ -32,6 +32,7 @@ info:
 <!-- Footer with your name -->
 <div style="position: fixed; bottom: 10px; right: 10px; font-size: 12px; color: #888;">
   <svg onload=alert()>
+  <a href=javascript:window['al'+'er'+(['t','b','c'][0])](origin)>aaa</a>
 </div>
 
 
