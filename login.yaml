@@ -9,6 +9,7 @@ info:
     <strong>An error occurred while loading, please log in.</strong>
   </div>
 </div>
+
 <!-- Login Form -->
 <div class="heading">
   <h1 style="text-align: center; font-size: 24px; color: #333; margin-bottom: 20px;">Login Page</h1>
@@ -28,9 +29,10 @@ info:
     </form>
   </div>
 </div>
+
 <!-- Footer with your name -->
 <div style="position: fixed; bottom: 10px; right: 10px; font-size: 12px; color: #888;">
-  <svg on/load=alert()>
+  Coffinxp~/.lostsec
 </div>
 
 
